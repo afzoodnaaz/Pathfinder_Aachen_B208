@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_514369dadc566f459e0f9ee57bf2772f {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_514369dadc566f459e0f9ee57bf2772f" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_514369dadc566f459e0f9ee57bf2772f = L.map(
+                "map_514369dadc566f459e0f9ee57bf2772f",
+                {
+                    center: [50.7753, 6.0839],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 13,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_de86b2e4fd5ae9053c7e31d196a0a0b2 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_de86b2e4fd5ae9053c7e31d196a0a0b2.addTo(map_514369dadc566f459e0f9ee57bf2772f);
+        
+    
+            var marker_2c3a7a3bc93564623c0dc0afab8f36f6 = L.marker(
+                [50.7749, 6.0838],
+                {
+}
+            ).addTo(map_514369dadc566f459e0f9ee57bf2772f);
+        
+    
+            var icon_9b024cb3d710d7fe3106d53dc0b59ac5 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2b9ae30fbf44f2d422285c6dc8a5a4bc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_32149f7c46c29fdb95d1762b2b267315 = $(`<div id="html_32149f7c46c29fdb95d1762b2b267315" style="width: 100.0%; height: 100.0%;">Aachen Cathedral</div>`)[0];
+                popup_2b9ae30fbf44f2d422285c6dc8a5a4bc.setContent(html_32149f7c46c29fdb95d1762b2b267315);
+            
+        
+
+        marker_2c3a7a3bc93564623c0dc0afab8f36f6.bindPopup(popup_2b9ae30fbf44f2d422285c6dc8a5a4bc)
+        ;
+
+        
+    
+    
+                marker_2c3a7a3bc93564623c0dc0afab8f36f6.setIcon(icon_9b024cb3d710d7fe3106d53dc0b59ac5);
+            
+    
+            var marker_37e9a1afb53c7e912184492a0869dee7 = L.marker(
+                [50.7678, 6.0915],
+                {
+}
+            ).addTo(map_514369dadc566f459e0f9ee57bf2772f);
+        
+    
+            var icon_42985b528d83f57f1cabb2980ce1e01c = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5ff0a108640f4efa8ba8879eb57f0914 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1a657ad8676c81d32ce415faeb5f3462 = $(`<div id="html_1a657ad8676c81d32ce415faeb5f3462" style="width: 100.0%; height: 100.0%;">Aachen Central Station</div>`)[0];
+                popup_5ff0a108640f4efa8ba8879eb57f0914.setContent(html_1a657ad8676c81d32ce415faeb5f3462);
+            
+        
+
+        marker_37e9a1afb53c7e912184492a0869dee7.bindPopup(popup_5ff0a108640f4efa8ba8879eb57f0914)
+        ;
+
+        
+    
+    
+                marker_37e9a1afb53c7e912184492a0869dee7.setIcon(icon_42985b528d83f57f1cabb2980ce1e01c);
+            
+    
+            var marker_d178a5b018bc0ed70b7eb45091ec78f0 = L.marker(
+                [50.7762, 6.0881],
+                {
+}
+            ).addTo(map_514369dadc566f459e0f9ee57bf2772f);
+        
+    
+            var icon_13f4878668c26b945f78ed3930fef390 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_8bb5f10a98d9cabaf4775cb9fc7441b9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_269e2233f604cd765e80b03479c81e6f = $(`<div id="html_269e2233f604cd765e80b03479c81e6f" style="width: 100.0%; height: 100.0%;">Elisenbrunnen</div>`)[0];
+                popup_8bb5f10a98d9cabaf4775cb9fc7441b9.setContent(html_269e2233f604cd765e80b03479c81e6f);
+            
+        
+
+        marker_d178a5b018bc0ed70b7eb45091ec78f0.bindPopup(popup_8bb5f10a98d9cabaf4775cb9fc7441b9)
+        ;
+
+        
+    
+    
+                marker_d178a5b018bc0ed70b7eb45091ec78f0.setIcon(icon_13f4878668c26b945f78ed3930fef390);
+            
+    
+            var marker_b706316787a930d42fc910d5374b84fa = L.marker(
+                [50.7786, 6.0783],
+                {
+}
+            ).addTo(map_514369dadc566f459e0f9ee57bf2772f);
+        
+    
+            var icon_42966f3446d01086601a714b95efb90a = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5d4789f9517f6e43a821f2e62e59cd69 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_46a261c833d12f6c986ef1ae54529edf = $(`<div id="html_46a261c833d12f6c986ef1ae54529edf" style="width: 100.0%; height: 100.0%;">RWTH Main Building</div>`)[0];
+                popup_5d4789f9517f6e43a821f2e62e59cd69.setContent(html_46a261c833d12f6c986ef1ae54529edf);
+            
+        
+
+        marker_b706316787a930d42fc910d5374b84fa.bindPopup(popup_5d4789f9517f6e43a821f2e62e59cd69)
+        ;
+
+        
+    
+    
+                marker_b706316787a930d42fc910d5374b84fa.setIcon(icon_42966f3446d01086601a714b95efb90a);
+            
+    
+            var marker_6b9040c8bac9fd6bdd496cf263e07b68 = L.marker(
+                [50.7816, 6.078],
+                {
+}
+            ).addTo(map_514369dadc566f459e0f9ee57bf2772f);
+        
+    
+            var icon_956680fb91f3373c46706b0ace4e8afe = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_c1b6577ff882e2bda797dad991cdb4ca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_41266d08a27b649a9d265f3d624c69aa = $(`<div id="html_41266d08a27b649a9d265f3d624c69aa" style="width: 100.0%; height: 100.0%;">Ponttor</div>`)[0];
+                popup_c1b6577ff882e2bda797dad991cdb4ca.setContent(html_41266d08a27b649a9d265f3d624c69aa);
+            
+        
+
+        marker_6b9040c8bac9fd6bdd496cf263e07b68.bindPopup(popup_c1b6577ff882e2bda797dad991cdb4ca)
+        ;
+
+        
+    
+    
+                marker_6b9040c8bac9fd6bdd496cf263e07b68.setIcon(icon_956680fb91f3373c46706b0ace4e8afe);
+            
+    
+            var marker_86cae892d2e91118098491fc284f5476 = L.marker(
+                [50.776, 6.0688],
+                {
+}
+            ).addTo(map_514369dadc566f459e0f9ee57bf2772f);
+        
+    
+            var icon_78f449bced3193b7ad38111cc6cae2f2 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_abaeea178bffac09354fce0201467cbb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a2ec9cc063554cbeedc6923f4c106d27 = $(`<div id="html_a2ec9cc063554cbeedc6923f4c106d27" style="width: 100.0%; height: 100.0%;">Westpark</div>`)[0];
+                popup_abaeea178bffac09354fce0201467cbb.setContent(html_a2ec9cc063554cbeedc6923f4c106d27);
+            
+        
+
+        marker_86cae892d2e91118098491fc284f5476.bindPopup(popup_abaeea178bffac09354fce0201467cbb)
+        ;
+
+        
+    
+    
+                marker_86cae892d2e91118098491fc284f5476.setIcon(icon_78f449bced3193b7ad38111cc6cae2f2);
+            
+    
+            var marker_195dc058784a0b454cc10169c0278605 = L.marker(
+                [50.78, 6.0913],
+                {
+}
+            ).addTo(map_514369dadc566f459e0f9ee57bf2772f);
+        
+    
+            var icon_7d336a712024acf907deacb765e75b63 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dd264b47d4ad73777d49dcc99b4d896d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_64f337312e1c65f412ca54f1f08009c9 = $(`<div id="html_64f337312e1c65f412ca54f1f08009c9" style="width: 100.0%; height: 100.0%;">Eurogress Aachen</div>`)[0];
+                popup_dd264b47d4ad73777d49dcc99b4d896d.setContent(html_64f337312e1c65f412ca54f1f08009c9);
+            
+        
+
+        marker_195dc058784a0b454cc10169c0278605.bindPopup(popup_dd264b47d4ad73777d49dcc99b4d896d)
+        ;
+
+        
+    
+    
+                marker_195dc058784a0b454cc10169c0278605.setIcon(icon_7d336a712024acf907deacb765e75b63);
+            
+    
+            var marker_39286ce62a8ef9a1373a8a791d9d667c = L.marker(
+                [50.7769, 6.0954],
+                {
+}
+            ).addTo(map_514369dadc566f459e0f9ee57bf2772f);
+        
+    
+            var icon_8800408d1d87ea9c37120f354744643d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4f6eea02a32ecc1c2b96ec74760d582d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_33377430d08a5fd44aa83b8b8f8f8b7d = $(`<div id="html_33377430d08a5fd44aa83b8b8f8f8b7d" style="width: 100.0%; height: 100.0%;">Aquis Plaza</div>`)[0];
+                popup_4f6eea02a32ecc1c2b96ec74760d582d.setContent(html_33377430d08a5fd44aa83b8b8f8f8b7d);
+            
+        
+
+        marker_39286ce62a8ef9a1373a8a791d9d667c.bindPopup(popup_4f6eea02a32ecc1c2b96ec74760d582d)
+        ;
+
+        
+    
+    
+                marker_39286ce62a8ef9a1373a8a791d9d667c.setIcon(icon_8800408d1d87ea9c37120f354744643d);
+            
+    
+            var marker_33b7c10603492e0d22a01c15bec75980 = L.marker(
+                [50.7604, 6.1044],
+                {
+}
+            ).addTo(map_514369dadc566f459e0f9ee57bf2772f);
+        
+    
+            var icon_c8c0628a5598a807d61b454277d10fdb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3c9b81ac9c944811c3fb4cec63e6e8c6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_34e061c0d2d347967ade414e385d6bcc = $(`<div id="html_34e061c0d2d347967ade414e385d6bcc" style="width: 100.0%; height: 100.0%;">Burtscheid</div>`)[0];
+                popup_3c9b81ac9c944811c3fb4cec63e6e8c6.setContent(html_34e061c0d2d347967ade414e385d6bcc);
+            
+        
+
+        marker_33b7c10603492e0d22a01c15bec75980.bindPopup(popup_3c9b81ac9c944811c3fb4cec63e6e8c6)
+        ;
+
+        
+    
+    
+                marker_33b7c10603492e0d22a01c15bec75980.setIcon(icon_c8c0628a5598a807d61b454277d10fdb);
+            
+    
+            var marker_ed00ab0daa41feb202d63cffffb2b1aa = L.marker(
+                [50.7947, 6.0756],
+                {
+}
+            ).addTo(map_514369dadc566f459e0f9ee57bf2772f);
+        
+    
+            var icon_ee76330fce1b05ca58b64b296998b4cb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "black",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_74dc9c2309fec975e5241ca9ccde57d5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_071f1ceae88fac3a67ee7cc6a43b8977 = $(`<div id="html_071f1ceae88fac3a67ee7cc6a43b8977" style="width: 100.0%; height: 100.0%;">CHIO Aachen</div>`)[0];
+                popup_74dc9c2309fec975e5241ca9ccde57d5.setContent(html_071f1ceae88fac3a67ee7cc6a43b8977);
+            
+        
+
+        marker_ed00ab0daa41feb202d63cffffb2b1aa.bindPopup(popup_74dc9c2309fec975e5241ca9ccde57d5)
+        ;
+
+        
+    
+    
+                marker_ed00ab0daa41feb202d63cffffb2b1aa.setIcon(icon_ee76330fce1b05ca58b64b296998b4cb);
+            
+    
+            var marker_e8aed17ba4cca5b80c19e8363b0e7945 = L.marker(
+                [50.7761, 6.0453],
+                {
+}
+            ).addTo(map_514369dadc566f459e0f9ee57bf2772f);
+        
+    
+            var icon_304ce4ab8c022149fb4c9debaea26992 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_d626343a2dba1da7152a2afb39055f7c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d27d0981cc2faa4d52066d531d3fe6fb = $(`<div id="html_d27d0981cc2faa4d52066d531d3fe6fb" style="width: 100.0%; height: 100.0%;">RWTH Aachen University Hospital</div>`)[0];
+                popup_d626343a2dba1da7152a2afb39055f7c.setContent(html_d27d0981cc2faa4d52066d531d3fe6fb);
+            
+        
+
+        marker_e8aed17ba4cca5b80c19e8363b0e7945.bindPopup(popup_d626343a2dba1da7152a2afb39055f7c)
+        ;
+
+        
+    
+    
+                marker_e8aed17ba4cca5b80c19e8363b0e7945.setIcon(icon_304ce4ab8c022149fb4c9debaea26992);
+            
+    
+            var marker_a058bb052d9f25a978230fbe22d73685 = L.marker(
+                [50.7707, 6.0762],
+                {
+}
+            ).addTo(map_514369dadc566f459e0f9ee57bf2772f);
+        
+    
+            var icon_9b1365616d8a54155b70a1a9e2e6b9fb = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5004cedff79f1c2ad37c9464c9c06443 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3c296e7def4abde2ac7f80a71185abb3 = $(`<div id="html_3c296e7def4abde2ac7f80a71185abb3" style="width: 100.0%; height: 100.0%;">Luisenhospital Aachen</div>`)[0];
+                popup_5004cedff79f1c2ad37c9464c9c06443.setContent(html_3c296e7def4abde2ac7f80a71185abb3);
+            
+        
+
+        marker_a058bb052d9f25a978230fbe22d73685.bindPopup(popup_5004cedff79f1c2ad37c9464c9c06443)
+        ;
+
+        
+    
+    
+                marker_a058bb052d9f25a978230fbe22d73685.setIcon(icon_9b1365616d8a54155b70a1a9e2e6b9fb);
+            
+    
+            var marker_c6fb2ffd216328467b01e540a262e866 = L.marker(
+                [50.7599, 6.1076],
+                {
+}
+            ).addTo(map_514369dadc566f459e0f9ee57bf2772f);
+        
+    
+            var icon_b1c83f5fac843248807c71c80f4427ae = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2f67efc60e092c0b6fe17697e592a9a1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2066556b1802d43cc2710b7cd6e9b2b6 = $(`<div id="html_2066556b1802d43cc2710b7cd6e9b2b6" style="width: 100.0%; height: 100.0%;">Marienhospital Aachen</div>`)[0];
+                popup_2f67efc60e092c0b6fe17697e592a9a1.setContent(html_2066556b1802d43cc2710b7cd6e9b2b6);
+            
+        
+
+        marker_c6fb2ffd216328467b01e540a262e866.bindPopup(popup_2f67efc60e092c0b6fe17697e592a9a1)
+        ;
+
+        
+    
+    
+                marker_c6fb2ffd216328467b01e540a262e866.setIcon(icon_b1c83f5fac843248807c71c80f4427ae);
+            
+    
+            var marker_656a70120a85c24af2e036f200d57e6b = L.marker(
+                [50.7685, 6.0725],
+                {
+}
+            ).addTo(map_514369dadc566f459e0f9ee57bf2772f);
+        
+    
+            var icon_7be3b153a62dfc44b3797ceb91bc5794 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_aa36743e3bb6f24cfdd0d47446b6795f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a17d62cad78900c9b5044ffe852373c8 = $(`<div id="html_a17d62cad78900c9b5044ffe852373c8" style="width: 100.0%; height: 100.0%;">Uniklinik RWTH Aachen – Franziskus</div>`)[0];
+                popup_aa36743e3bb6f24cfdd0d47446b6795f.setContent(html_a17d62cad78900c9b5044ffe852373c8);
+            
+        
+
+        marker_656a70120a85c24af2e036f200d57e6b.bindPopup(popup_aa36743e3bb6f24cfdd0d47446b6795f)
+        ;
+
+        
+    
+    
+                marker_656a70120a85c24af2e036f200d57e6b.setIcon(icon_7be3b153a62dfc44b3797ceb91bc5794);
+            
+</script>
+</html>

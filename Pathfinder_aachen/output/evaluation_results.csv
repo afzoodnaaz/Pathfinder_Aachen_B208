@@ -1,0 +1,6 @@
+case_id,start_location,nearest_hospital,dijkstra_path,astar_path,dijkstra_distance_km,astar_distance_km,match
+1,Aachen Cathedral,Luisenhospital Aachen,Aachen Cathedral -> Luisenhospital Aachen,Aachen Cathedral -> Luisenhospital Aachen,0.71,0.71,True
+2,Aachen Central Station,Marienhospital Aachen,Aachen Central Station -> Marienhospital Aachen,Aachen Central Station -> Marienhospital Aachen,1.43,1.43,True
+3,RWTH Main Building,Luisenhospital Aachen,RWTH Main Building -> Aachen Cathedral -> Luisenhospital Aachen,RWTH Main Building -> Aachen Cathedral -> Luisenhospital Aachen,1.27,1.27,True
+4,Burtscheid,Marienhospital Aachen,Burtscheid -> Marienhospital Aachen,Burtscheid -> Marienhospital Aachen,0.23,0.23,True
+5,CHIO Aachen,Luisenhospital Aachen,CHIO Aachen -> Ponttor -> Aachen Cathedral -> Luisenhospital Aachen,CHIO Aachen -> Ponttor -> Aachen Cathedral -> Luisenhospital Aachen,3.03,3.03,True
